@@ -19,7 +19,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@eventuras/logger": "^0.9.1",
+    "@eventuras/logger": "^0.10.0",
     "discord.js": "^14.27.0",
     "dotenv": "^18.0.1",
     "express": "^5.2.1",
